@@ -3,7 +3,7 @@ SRC = src
 OBJ = obj
 BIN = bin
 
-CFLAGS = -Wall -Wextra -O1 -I$(SRC)
+CFLAGS = -Wall -Wextra -O3 -I$(SRC)
 LDFLAGS =
 LDLIBS = -lm
 
